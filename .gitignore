@@ -1,0 +1,29 @@
+# Environment and credentials — never commit
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p7b
+*.ca-bundle
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build output
+dist/
+build/
+*.exe
+
+# Logs
+log/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# transfer artefact
+docs-images.zip

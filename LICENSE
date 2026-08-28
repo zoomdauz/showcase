@@ -1,0 +1,27 @@
+Copyright (c) 2023-2026 Zoomda. All rights reserved.
+
+This repository contains a partial extract of the source code of the Zoomda
+platform. It is published solely so that the engineering of the platform can be
+reviewed by evaluators, juries and prospective partners.
+
+THIS IS NOT OPEN SOURCE SOFTWARE.
+
+No licence, express or implied, is granted to any person to use, copy, modify,
+merge, publish, distribute, sublicense, sell, or create derivative works from
+any part of this source code, in whole or in part, for any purpose, commercial
+or non-commercial.
+
+You may:
+  - read this source code;
+  - reference it in an evaluation, review or report.
+
+You may not:
+  - compile, deploy or operate this code or any derivative of it;
+  - incorporate any part of it into another work;
+  - redistribute it, in original or modified form.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+For licensing enquiries: info@zoomda.uz
